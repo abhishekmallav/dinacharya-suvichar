@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### When shame becomes a management style, engagement dies. When failure is not an option we can forget about learning, creativity, and innovation .
+> *- Brené Brown*
+>
+> `[6]  ● ● ● ● ● ●`
+
+
+
 > ### Nothing Succeeds Like Success".
 > *- Behnam Rajabpoor*
 >
