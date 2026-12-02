@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### What is failure to a person who is not afraid to learn from it and try again?
+> *- *
+>
+> `[9]  ● ● ● ● ● ● ● ● ●`
+
+
+
 > ### There could be no honor in a sure success  but much might be wrested from a sure defeat.
 > *- T. E. Lawrence*
 >
