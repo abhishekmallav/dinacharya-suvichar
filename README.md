@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Behind every self-made person are blood, sweat and tears.
+> *- *
+>
+> `[5]  ● ● ● ● ●`
+
+
+
 > ### What is failure to a person who is not afraid to learn from it and try again?
 > *- *
 >
