@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### One life. One marathon. One goal.
+> *- Alin Sav*
+>
+> `[1]  ●`
+
+
+
 > ### It is not the employer who pays the wages. Employers only handle the money. It is the customer who pays the wages.
 > *- Henry Ford*
 >
