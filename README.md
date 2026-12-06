@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### A discovery is said to be an accident meeting a prepared mind.
+> *- Albert Szent-Györgyi*
+>
+> `[4]  ● ● ● ●`
+
+
+
 > ### One life. One marathon. One goal.
 > *- Alin Sav*
 >
