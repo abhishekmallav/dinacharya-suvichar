@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### You cannot walk in a great man's shoes without getting sores on your feet.
+> *- Matshona Dhliwayo*
+>
+> `[9]  ● ● ● ● ● ● ● ● ●`
+
+
+
 > ### A discovery is said to be an accident meeting a prepared mind.
 > *- Albert Szent-Györgyi*
 >
