@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### The key to success for Sony, and to everything in business, science and technology for that matter, is never to follow the others.
+> *- Masaru Ibuka*
+>
+> `[9]  ● ● ● ● ● ● ● ● ●`
+
+
+
 > ### You cannot walk in a great man's shoes without getting sores on your feet.
 > *- Matshona Dhliwayo*
 >
