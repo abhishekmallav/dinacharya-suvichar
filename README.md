@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### We can never achieve and succeed without first making excellence second nature.
+> *- Jolene Church*
+>
+> `[8]  ● ● ● ● ● ● ● ●`
+
+
+
 > ### The key to success for Sony, and to everything in business, science and technology for that matter, is never to follow the others.
 > *- Masaru Ibuka*
 >
