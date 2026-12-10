@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### It's weak and despicable to go on wanting things and not trying to get them.
+> *- Joanna Field*
+>
+> `[8]  ● ● ● ● ● ● ● ●`
+
+
+
 > ### We can never achieve and succeed without first making excellence second nature.
 > *- Jolene Church*
 >
