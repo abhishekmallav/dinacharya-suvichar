@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Only those who dare to fail greatly can ever achieve greatly.
+> *- Robert F. Kennedy*
+>
+> `[5]  ● ● ● ● ●`
+
+
+
 > ### It's weak and despicable to go on wanting things and not trying to get them.
 > *- Joanna Field*
 >
