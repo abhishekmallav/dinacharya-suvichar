@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Don't wait till tomorrow to start your dream. Moreover, didn't you say yesterday that you would start today?
+> *- *
+>
+> `[2]  ● ●`
+
+
+
 > ### Only those who dare to fail greatly can ever achieve greatly.
 > *- Robert F. Kennedy*
 >
