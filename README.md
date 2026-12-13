@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### When you seek, you lead in discovery.
+> *- Jean Hamilton-Fford*
+>
+> `[4]  ● ● ● ●`
+
+
+
 > ### Don't wait till tomorrow to start your dream. Moreover, didn't you say yesterday that you would start today?
 > *- *
 >
