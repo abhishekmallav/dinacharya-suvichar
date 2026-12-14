@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Victory belongs to the most persevering.
+> *- Napoleon Bonaparte*
+>
+> `[8]  ● ● ● ● ● ● ● ●`
+
+
+
 > ### When you seek, you lead in discovery.
 > *- Jean Hamilton-Fford*
 >
