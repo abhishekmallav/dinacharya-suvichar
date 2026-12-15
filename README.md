@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Diligence makes big dreams come to past
+> *- Sunday Adelaja*
+>
+> `[10]  ● ● ● ● ● ● ● ● ● ●`
+
+
+
 > ### Victory belongs to the most persevering.
 > *- Napoleon Bonaparte*
 >
