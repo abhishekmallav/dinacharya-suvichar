@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Failure is always an option
+> *- Adam Savage*
+>
+> `[6]  ● ● ● ● ● ●`
+
+
+
 > ### Diligence makes big dreams come to past
 > *- Sunday Adelaja*
 >
