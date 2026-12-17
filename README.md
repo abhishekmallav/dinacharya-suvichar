@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Opportunity is missed by most people because it is dressed in overalls and looks like work.
+> *- Thomas A. Edison*
+>
+> `[3]  ● ● ●`
+
+
+
 > ### Failure is always an option
 > *- Adam Savage*
 >
