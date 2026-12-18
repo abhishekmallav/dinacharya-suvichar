@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### One who achieves through struggle has a far good taste of happiness than who gains at once.
+> *- Auliq-Ice*
+>
+> `[1]  ●`
+
+
+
 > ### Opportunity is missed by most people because it is dressed in overalls and looks like work.
 > *- Thomas A. Edison*
 >
