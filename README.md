@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### The surest path to success is to learn to have a healthy relationship with failure. If we aren't failing, then we aren't doing anything interesting.
+> *- Kristen Lamb*
+>
+> `[4]  ● ● ● ●`
+
+
+
 > ### One who achieves through struggle has a far good taste of happiness than who gains at once.
 > *- Auliq-Ice*
 >
