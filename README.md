@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### A Dreamer fails multiple times. A failure fails only once.
+> *- Manoj Arora*
+>
+> `[2]  ● ●`
+
+
+
 > ### The surest path to success is to learn to have a healthy relationship with failure. If we aren't failing, then we aren't doing anything interesting.
 > *- Kristen Lamb*
 >
