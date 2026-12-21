@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### The sum of all your mistakes are equal to your success
+> *- Thabiso Monkoe*
+>
+> `[6]  ● ● ● ● ● ●`
+
+
+
 > ### A Dreamer fails multiple times. A failure fails only once.
 > *- Manoj Arora*
 >
