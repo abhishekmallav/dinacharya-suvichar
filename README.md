@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Turn the mess of your life to a message of triumph for the world.
+> *- Debasish Mridha*
+>
+> `[10]  ● ● ● ● ● ● ● ● ● ●`
+
+
+
 > ### The sum of all your mistakes are equal to your success
 > *- Thabiso Monkoe*
 >
