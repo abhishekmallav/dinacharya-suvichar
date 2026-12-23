@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Every big dream starts small.
+> *- Robin S. Sharma*
+>
+> `[10]  ● ● ● ● ● ● ● ● ● ●`
+
+
+
 > ### Turn the mess of your life to a message of triumph for the world.
 > *- Debasish Mridha*
 >
