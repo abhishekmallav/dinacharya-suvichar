@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Life will not give you what you want, it will give you what you work for.
+> *- Systenious Makhubele*
+>
+> `[9]  ● ● ● ● ● ● ● ● ●`
+
+
+
 > ### Every big dream starts small.
 > *- Robin S. Sharma*
 >
