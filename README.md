@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### The most important thing you need to do to accomplish your purpose is to stop, get comfortable, sit down and find time for thinking
+> *- Sunday Adelaja*
+>
+> `[4]  ● ● ● ●`
+
+
+
 > ### Life will not give you what you want, it will give you what you work for.
 > *- Systenious Makhubele*
 >
