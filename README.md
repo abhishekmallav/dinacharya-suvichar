@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Many people are so poor that the only thing they have is money. Cultivate your spiritual growth.
+> *- Rodolfo Costa*
+>
+> `[10]  ● ● ● ● ● ● ● ● ● ●`
+
+
+
 > ### The most important thing you need to do to accomplish your purpose is to stop, get comfortable, sit down and find time for thinking
 > *- Sunday Adelaja*
 >
