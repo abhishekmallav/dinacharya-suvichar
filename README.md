@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### You know, Molly, if you can hold in your mind what you want long enough, you shall have it.
+> *- Kent Allan Rees*
+>
+> `[1]  ●`
+
+
+
 > ### Many people are so poor that the only thing they have is money. Cultivate your spiritual growth.
 > *- Rodolfo Costa*
 >
