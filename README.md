@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Success is due less to ability than to zeal.
+> *- Charles Buxton*
+>
+> `[9]  ● ● ● ● ● ● ● ● ●`
+
+
+
 > ### I attribute my success to this - I never gave or took any excuse.
 > *- Florence Nightingale*
 >
