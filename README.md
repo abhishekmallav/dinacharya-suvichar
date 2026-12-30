@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### An individual excels where the institution fails.
+> *- Joel T. McGrath*
+>
+> `[4]  ● ● ● ●`
+
+
+
 > ### Success is due less to ability than to zeal.
 > *- Charles Buxton*
 >
