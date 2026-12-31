@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Money is like fire. It is only good when there's just the right amount of it, when it's properly contained and under your control.
+> *- Vera Nazarian*
+>
+> `[6]  ● ● ● ● ● ●`
+
+
+
 > ### An individual excels where the institution fails.
 > *- Joel T. McGrath*
 >
