@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Wisdom clears the mind of delusions thus making it more focused to achieve excellence.
+> *- - Anuj Bajaj*
+>
+> `[7]  ● ● ● ● ● ● ●`
+
+
+
 > ### Money is like fire. It is only good when there's just the right amount of it, when it's properly contained and under your control.
 > *- Vera Nazarian*
 >
