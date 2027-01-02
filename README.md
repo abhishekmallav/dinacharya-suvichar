@@ -5,6 +5,13 @@ Github Commit Automation via Github Actions. This repository is a template for a
 
 <!-- HEADER -->
 
+> ### Believe in your infinite potential. Your only limitations are those you set upon yourself.
+> *- Roy T. Bennett*
+>
+> `[2]  ● ●`
+
+
+
 > ### Wisdom clears the mind of delusions thus making it more focused to achieve excellence.
 > *- - Anuj Bajaj*
 >
